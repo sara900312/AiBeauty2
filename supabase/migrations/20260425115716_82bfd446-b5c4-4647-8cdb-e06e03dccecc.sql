@@ -1,0 +1,1 @@
+ALTER TABLE public.products ALTER COLUMN updated_at DROP NOT NULL;
